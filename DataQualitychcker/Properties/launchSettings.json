@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DataQualitychcker": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
